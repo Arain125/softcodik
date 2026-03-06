@@ -1,0 +1,316 @@
+/* ===== OUR WORK PORTFOLIO SECTION ===== */
+.portfolio-section {
+  background: #f8f8f8;
+  padding: 80px 0;
+}
+
+.portfolio-container {
+  margin: 0 auto;
+  padding: 80px;
+  background: #FFFFFF;
+  border-radius: 140px;
+}
+
+.portfolio-heading {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 70px;
+  text-align: center;
+  color: #1C4332;
+  margin: 0 0 20px;
+}
+
+.portfolio-subtext {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  text-align: center;
+  color: #1C4332;
+  margin: 0 0 60px;
+}
+
+.portfolio-slider {
+  position: relative;
+  overflow: hidden;
+}
+
+.portfolio-slide {
+  display: none;
+  opacity: 0;
+  transition: opacity 0.8s ease-in-out;
+}
+
+.portfolio-slide.active {
+  display: block;
+  opacity: 1;
+}
+
+/* Slide Header */
+.slide-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.slide-heading {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 45px;
+  color: #51B688;
+  margin: 0;
+  flex: 1;
+}
+
+.slide-navigation {
+  display: flex;
+  gap: 15px;
+}
+
+.slide-arrow {
+  width: 50px;
+  height: 50px;
+  background: #FFFFFF;
+  border: 1px solid #1C43321F;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  flex-shrink: 0;
+}
+
+.slide-arrow:hover {
+  background: #F8F8F8;
+}
+
+/* Slide Tags */
+.slide-tags {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.slide-tag {
+  height: 50px;
+  padding: 10px 20px;
+  background: #FFFFFF;
+  border: 1px solid #1C43321F;
+  border-radius: 1000px;
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #1C4332;
+  display: inline-flex;
+  align-items: center;
+}
+
+/* Slide Content */
+.slide-content {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.slide-mockup {
+  width: 900px;
+  height: 600px;
+  border-radius: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #F8F8F8;
+}
+
+.slide-mockup img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.slide-right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  width: 360px;
+  flex-shrink: 0;
+}
+
+.slide-description-box {
+  height: 280px;
+  padding: 30px;
+  background: #F8F8F8;
+  border-radius: 24px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+
+.slide-description {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #1C4332;
+  line-height: 22px;
+  margin: 0;
+}
+
+.slide-secondary-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 24px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: #F8F8F8;
+}
+
+.slide-secondary-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/* ================================ */
+/* ===== DESKTOP RESPONSIVE ======= */
+/* ================================ */
+
+@media (max-width: 1400px) {
+  .slide-content { flex-direction: column; align-items: center; }
+  .slide-mockup, .slide-right-column, .slide-description-box, .slide-secondary-img {
+    width: 100%; max-width: 900px;
+  }
+  .slide-mockup { height: 600px; }
+  .slide-description-box, .slide-secondary-img { min-height: 290px; }
+}
+
+@media (max-width: 1200px) {
+  .portfolio-container { padding: 60px 40px; border-radius: 80px; }
+}
+
+@media (max-width: 900px) {
+  .portfolio-heading { font-size: 50px; }
+  .slide-header { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .slide-heading { font-size: 35px; }
+  .slide-tag { font-size: 18px; height: 40px; }
+  .slide-mockup { height: 500px; }
+}
+
+
+/* ================================ */
+/* ======== MOBILE 768px ========== */
+/* ================================ */
+@media (max-width: 768px) {
+
+  .portfolio-section {
+    padding: 40px 0;
+  }
+
+  .portfolio-container {
+    padding: 24px 16px;
+    border-radius: 24px;
+    margin: 0 16px;
+  }
+
+  /* Main heading */
+  .portfolio-heading {
+    font-size: 34px;
+    margin: 0 0 12px;
+    text-align: left;
+  }
+
+  /* Main subtext */
+  .portfolio-subtext {
+    font-size: 16px;
+    margin: 0 0 30px;
+    text-align: left;
+  }
+
+  /* Slide header — heading + arrows row */
+  .slide-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 16px;
+  }
+
+  /* Slide heading */
+  .slide-heading {
+    font-size: 26px;
+  }
+
+  /* Arrow buttons */
+  .slide-arrow {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Tags */
+  .slide-tags {
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+
+  .slide-tag {
+    font-size: 14px;
+    height: 34px;
+    padding: 6px 14px;
+    border-radius: 1000px;
+  }
+
+  /* Mockup image */
+  .slide-mockup {
+    width: 100%;
+    height: 220px;
+    border-radius: 16px;
+  }
+
+  /* Description box */
+  .slide-description-box {
+    height: auto;
+    min-height: auto;
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  /* Description text */
+  .slide-description {
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  /* Secondary image */
+  .slide-secondary-img {
+    border-radius: 16px;
+    min-height: 200px;
+  }
+
+  /* Right column */
+  .slide-right-column {
+    width: 100%;
+    gap: 16px;
+  }
+
+  /* Navigation arrows row — move below heading */
+  .slide-navigation {
+    gap: 10px;
+  }
+}
+
+
+/* ================================ */
+/* ======== SMALL 480px =========== */
+/* ================================ */
+@media (max-width: 480px) {
+  .portfolio-container {
+    padding: 20px 14px;
+    margin: 0 12px;
+    border-radius: 20px;
+  }
+
+  .portfolio-heading { font-size: 28px; }
+  .portfolio-subtext { font-size: 15px; }
+  .slide-heading { font-size: 22px; }
+  .slide-mockup { height: 190px; }
+}

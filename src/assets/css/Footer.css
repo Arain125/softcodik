@@ -1,0 +1,220 @@
+/* =============================================
+   Footer Component CSS
+   ============================================= */
+
+.footer {
+  background: linear-gradient(180deg, #1C4332 0%, #153528 100%);
+  padding: 250px 0 40px 0;
+  color: #fff;
+}
+
+.footer-container {
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+/* ===== GRID ===== */
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr 1fr 1.2fr;
+  gap: 80px;
+}
+
+/* ===== LOGO ===== */
+.footer-logo {
+  width: 180px;
+  height: 70px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+/* ===== HEADINGS ===== */
+.footer-heading {
+  font-family: "General Sans", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* ===== TEXT ===== */
+.footer-col p,
+.footer-col li,
+.footer-bottom p {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.4;
+  color: #fff;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col li {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+}
+
+.footer-col li:hover {
+  opacity: 0.7;
+}
+
+.footer-small-text {
+  margin-bottom: 20px;
+}
+
+/* ===== BUTTON ===== */
+.footer-btn {
+  display: inline-block;
+  background: #51B688;
+  color: #fff;
+  padding: 14px 24px;
+  text-decoration: none;
+  font-family: "General Sans", sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  transition: background 0.3s ease;
+}
+
+.footer-btn:hover {
+  background: #45a077;
+}
+
+/* ===== BOTTOM ===== */
+.footer-bottom {
+  margin-top: 80px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+}
+
+.footer-socials img {
+  cursor: pointer;
+  transition: opacity 0.3s ease;
+  width: 24px;
+  height: 24px;
+}
+
+.footer-socials img:hover {
+  opacity: 0.7;
+}
+
+/* ===== RESPONSIVE - TABLET ===== */
+@media (max-width: 1200px) {
+  .footer-container {
+    padding: 0 60px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+  }
+}
+
+@media (max-width: 768px) {
+  .footer {
+    padding: 60px 0 40px 0;
+  }
+
+  .footer-container {
+    padding: 0 30px;
+    padding-top: 160px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+  }
+}
+
+/* ===== MOBILE SPECIFIC (600px) ===== */
+/* Sirf logo, tagline, copyright aur social icons dikhenge */
+@media (max-width: 600px) {
+  .footer {
+    padding: 50px 0 30px 0;
+  }
+
+  .footer-container {
+    padding: 0 20px;
+    padding-top: 160px;
+  }
+
+  /* HIDE: Services, Company, Get Started columns */
+  .footer-col:not(.footer-brand) {
+    display: none !important;
+  }
+
+  /* SHOW ONLY: Logo + Tagline centered */
+  .footer-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 0;
+  }
+
+  .footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-logo {
+    width: 140px;
+    height: auto;
+    margin-bottom: 15px;
+  }
+
+  /* Tagline text - 16px as per requirement */
+  .footer-brand p {
+    font-size: 16px;
+    max-width: 300px;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  /* Bottom section - copyright + socials centered */
+  .footer-bottom {
+    margin-top: 40px;
+    padding-top: 20px;
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  /* Copyright text - 16px */
+  .footer-bottom p {
+    font-size: 16px;
+    margin: 0;
+  }
+
+  /* Social icons */
+  .footer-socials {
+    gap: 20px;
+    justify-content: center;
+  }
+
+  .footer-socials img {
+    width: 22px;
+    height: 22px;
+  }
+}

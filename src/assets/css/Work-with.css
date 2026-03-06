@@ -1,0 +1,348 @@
+/* ===== HOW WE WORK WITH YOU SECTION ===== */
+.work-process-section {
+  background: #f8f8f8;
+  padding: 80px 0;
+}
+
+.work-process-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+  /* padding: 0 20px; */
+}
+
+.work-heading {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 70px;
+  color: #1C4332;
+  margin: 0 0 20px;
+}
+
+.work-subtext {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #1C4332;
+  margin: 0 0 40px;
+}
+
+.work-tags {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0px;
+}
+
+.work-tag {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #1C4332;
+  color: #FFFFFF;
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  border-radius: 1000px;
+}
+
+.work-tag-text {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  margin-left: 20px;
+  font-size: 22px;
+  color: #1C4332;
+}
+
+/* ===== PROCESS STEPS ===== */
+.process-steps-section {
+  background: #f8f8f8;
+  padding: 40px 0;
+}
+
+.process-steps-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Card — sticky by default (desktop) */
+/* .process-step-card {
+  background: #FFFFFF;
+  border-radius: 24px;
+  padding: 40px;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+  margin-bottom: 30px;
+  position: sticky;
+  cursor: default;
+} */
+.process-step-card{
+    background:#fff;
+    border-radius:24px;
+    padding:40px;
+    display:flex;
+    gap:30px;
+    align-items:flex-start;
+    margin-bottom:130px; 
+    position:sticky; 
+    /* margin-top:320px; */
+}
+/* Header row — always visible */
+.step-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+/* Toggle icon — hidden on desktop */
+.step-toggle-icon {
+  display: none;
+  font-size: 24px;
+  font-weight: 300;
+  color: #1C4332;
+  flex-shrink: 0;
+  line-height: 1;
+  margin-top: 6px;
+}
+
+/* Body — always visible on desktop */
+.step-body {
+  display: block;
+}
+
+.step-icon-box {
+  flex-shrink: 0;
+  width: 80px;
+  height: 80px;
+  background: #F1F9F5;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.step-icon-box img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.step-content { flex: 1; }
+
+.step-heading {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 45px;
+  color: #1C4332;
+  margin: 0 0 10px;
+}
+
+.step-duration {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #51B688;
+  margin: 0 0 20px;
+}
+
+.step-label {
+  font-family: "General Sans", sans-serif;
+  font-weight: 500;
+  font-size: 22px;
+  color: #51B688;
+  margin: 20px 0 10px;
+}
+
+.step-text {
+  font-family: "General Sans", sans-serif;
+  font-weight: 400;
+  font-size: 22px;
+  color: #1C4332;
+  margin: 0 0 15px;
+  line-height: 1.6;
+}
+
+/* ===== READY CTA ===== */
+.ready-cta-section {
+  background: #f8f8f8;
+  padding: 80px 0;
+}
+
+.ready-cta-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.ready-cta-heading {
+  font-family: "PT Serif", serif;
+  font-weight: 400;
+  font-size: 45px;
+  color: #1C4332;
+  margin: 0 0 40px;
+}
+
+.ready-cta-btn {
+  display: flex;
+  width: 452px;
+  max-width: 100%;
+  padding: 25px 50px;
+  background: #51B688;
+  color: #FFFFFF;
+  font-family: "General Sans", sans-serif;
+  font-weight: 600;
+  font-size: 20px;
+  text-decoration: none;
+  text-transform: uppercase;
+  transition: background 0.3s ease;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.ready-cta-btn:hover { background: #45a077; }
+
+
+/* ================================ */
+/* ======== TABLET 900px ========== */
+/* ================================ */
+@media (max-width: 900px) {
+  .work-heading { font-size: 50px; }
+  .work-subtext { font-size: 20px; }
+  .work-tag, .work-tag-text { font-size: 18px; }
+  .step-heading { font-size: 35px; }
+  .step-duration, .step-label, .step-text { font-size: 18px; }
+  .step-icon-box { width: 60px; height: 60px; }
+  .step-icon-box img { width: 30px; height: 30px; }
+  .ready-cta-heading { font-size: 35px; }
+  .ready-cta-btn { width: 100%; height: auto; padding: 20px 30px; font-size: 18px; }
+}
+
+
+/* ================================ */
+/* ======== MOBILE 768px ========== */
+/* ================================ */
+@media (max-width: 768px) {
+
+  /* Heading section */
+  .work-process-section { padding: 0; }
+
+  .work-heading {
+    font-size: 34px;
+    margin: 0 0 12px;
+  }
+
+  .work-subtext {
+    font-size: 16px;
+    margin: 0 0 20px;
+  }
+
+  .work-tags {
+    flex-direction: row;
+    align-items: center;
+    gap: 10px;
+  }
+
+  .work-tag {
+    font-size: 16px;
+    padding: 8px 18px;
+  }
+
+  .work-tag-text {
+    font-size: 16px;
+    margin-left: 0;
+    text-align: center;
+  }
+
+  /* Steps section */
+  .process-steps-section { padding: 20px 0; }
+  .process-steps-container { padding: 0 16px; }
+
+  /* Card — STICKY stays ON for mobile too (same as desktop) */
+  .process-step-card {
+    padding: 16px;
+    gap: 12px;
+    border-radius: 16px;
+    margin-bottom: 16px;
+    cursor: pointer;
+    /* sticky position stays — same desktop effect */
+  }
+
+  /* Show toggle +/- icon on mobile */
+  .step-toggle-icon {
+    display: block;
+  }
+
+  /* Icon box smaller */
+  .step-icon-box {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+  }
+
+  .step-icon-box img {
+    width: 24px;
+    height: 24px;
+  }
+
+  /* Heading */
+  .step-heading {
+    font-size: 26px;
+    margin: 0 0 4px;
+  }
+
+  /* Duration */
+  .step-duration {
+    font-size: 14px;
+    margin: 0;
+  }
+
+  /* Labels */
+  .step-label { font-size: 14px; margin: 10px 0 4px; }
+
+  /* Body text */
+  .step-text { font-size: 14px; margin: 0 0 8px; line-height: 1.5; }
+
+  /* Body — HIDDEN by default on mobile */
+  .step-body {
+    display: none;
+    margin-top: 14px;
+    border-top: 1px solid #1C43321F;
+    padding-top: 14px;
+  }
+
+  /* Body — SHOW when card is open */
+  .step-open .step-body {
+    display: block;
+  }
+
+  /* CTA */
+  .ready-cta-section { display: none; }
+
+  .ready-cta-heading {
+    font-size: 26px;
+    margin: 0 0 24px;
+  }
+
+  .ready-cta-btn {
+    width: 100%;
+    height: auto;
+    padding: 18px 20px;
+    font-size: 16px;
+  }
+}
+
+
+/* ================================ */
+/* ======== SMALL 480px =========== */
+/* ================================ */
+@media (max-width: 480px) {
+  .work-heading { font-size: 28px; }
+  .step-heading { font-size: 22px; }
+  .ready-cta-heading { font-size: 22px; }
+  .ready-cta-btn { font-size: 15px; }
+}
